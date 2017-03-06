@@ -1,4 +1,4 @@
-A tree spirit sapling is similar to a normal sapling, but spawns a [[Spirit Tree]]. They drop from [[Spirit Tree Leaves]] and normal leaves.
+A tree spirit sapling is similar to a normal sapling, but spawns a [[Spirit Tree]]. They drop from [[Spirit Tree Leaves]] and normal leaves. Normal saplings must be grown on [[Spirit Tree Grass]] or on a [[Spirit Tree Core]].
 
 # Crafting
 
