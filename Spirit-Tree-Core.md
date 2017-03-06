@@ -1,3 +1,5 @@
+Spirit tree cores are spawned with their corresponding [[Spirit Tree Sapling]].
+
 # Elder
 
 The elder tree spirit core is a [[tree spirit's|Tree Spirit]] main core. If it is destroyed or the player wanders too far away from the core, tree, and tree spirit will die.
