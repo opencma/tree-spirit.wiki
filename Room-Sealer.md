@@ -6,6 +6,11 @@ The room must be a cuboid and composed of spirit tree logs and [[Spirit Tree Doo
 - Minimum: 5x5x5
 - Maximum: 100x100x100
 
+# Crafting
+
+The room sealer is crafted with a brown mushroom and [[spirit tree essence]].
+
 ## Screenshots
+[<img src="http://i.imgur.com/CXYybUs.png" height="100">](http://i.imgur.com/CXYybUs.png)
 [<img src="http://i.imgur.com/m7cUox6.png" height="100">](http://i.imgur.com/m7cUox6.png)
 [<img src="http://i.imgur.com/VnaYaKa.png" height="100">](http://i.imgur.com/VnaYaKa.png)
