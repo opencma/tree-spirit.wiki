@@ -14,7 +14,7 @@ Sets the seconds a tree spirit may be away from their tree.
 
 ## Block Update Logs | Tick Logs
 
-Determines if [[Tree Spirit Logs]] should check if they are in a valid location of block updates and/or random ticks(like leaves).
+Determines if [[Spirit Tree Logs|Spirit Tree Log]] should check if they are in a valid location of block updates and/or random ticks(like leaves).
 
 ## Only Kill Normal
 
