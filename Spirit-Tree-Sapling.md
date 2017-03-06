@@ -2,7 +2,7 @@ A tree spirit sapling is similar to a normal sapling, but spawns a [[Spirit Tree
 
 # Crafting
 
-- Normal: any sapling and [[Tree Spirit Essence]].
+- Normal: any sapling and [[Spirit Tree Essence]].
 - Elder: normal tree spirit sapling and 4 essences
 - Dimension: normal tree spirit sapling, 4 essences, and 4 ender pearls
 
