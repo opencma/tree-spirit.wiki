@@ -6,7 +6,7 @@ Server/client settings
 
 ## Core Feeds Players
 
-This determines the type of players that [[Tree Spirit Cores|Tree Spirit Core]] will feed. Options are `TREE_SPIRIT`, `NONE`, and `NORMAL`. If [Touch of Beacon](https://github.com/rolandoislas/Touch-of-Beacon) is not installed this option will not be available.
+This determines the type of players that [[Spirit Tree Cores|Spirit Tree Core]] will feed. Options are `TREE_SPIRIT`, `NONE`, and `NORMAL`. If [Touch of Beacon](https://github.com/rolandoislas/Touch-of-Beacon) is not installed this option will not be available.
 
 ## Death Time
 
