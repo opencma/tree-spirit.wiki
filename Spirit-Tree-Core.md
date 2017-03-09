@@ -10,7 +10,11 @@ Dimension cores act as a bridge between dimensions for the tree spirit and their
 
 # Normal
 
-No use.
+A normal core is crafted with 8 [[Spirit Tree Essence]] around a [[Spirit Tree Log]].
+
+Right-clicking an elder core with a normal core consumes the normal core to increase the elder core's protection radius by one. This can be applied two times for a total radius of three.
+
+Shift-right-clicking on the elder core returns a normal core if the elder core has been upgraded.
 
 # Fed | Touch of Beacon
 
