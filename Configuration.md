@@ -39,9 +39,23 @@ Changes the death warning type.
 
 Toggles for the types of passive core destruction.
 
-# Zombies, Creepers, Skeletons
+## Zombies, Creepers, Skeletons
 
 TODO Animations
 - Zombies - will path-find to the core and attempt to break it from melee range
 - Skeletons - same as Zombies (TODO implement ranged AI)
 - Creepers - `That's a nice core you've got there...`
+
+# Advanced
+
+## Default Generator Sky Tree
+
+Sets the [[Sky Tree]] world type as default when creating a new world
+
+## Player Death Destroys Core
+
+This determines if the core should be destroyed when the player dies. It is meant for skyblock use and can result in a death loop if the player's core is too far away from spawn to get there before the death counter finishes.
+
+## Enable World Type Sky Tree
+
+Does not register the sky tree world generator by default.
