@@ -1,0 +1,1 @@
+Sky Tree is a world generation option that enables void world generation for the overworld, nether, and end. It spawns a 3x3x3 starting dirt/grass cube and sets the world spawn point to the top center of the cube.
