@@ -4,6 +4,10 @@ Tree Spirit uses Minecraft Forge's configuration scheme. Settings can be edited 
 
 Server/client settings
 
+## Grow Crops Around Player
+
+If enabled, the crop growth rate will be increased 1 block radius around a [[tree spirit]].
+
 ## Core Feeds Players
 
 This determines the type of players that [[Spirit Tree Cores|Spirit Tree Core]] will feed. Options are `TREE_SPIRIT`, `NONE`, and `NORMAL`. If [Touch of Beacon](https://github.com/rolandoislas/Touch-of-Beacon) is not installed this option will not be available.
@@ -59,3 +63,7 @@ This determines if the core should be destroyed when the player dies. It is mean
 ## Enable World Type Sky Tree
 
 Does not register the sky tree world generator by default.
+
+## Root Blocks
+
+Allows the users to specify a list of blocks that will be considered root blocks.
